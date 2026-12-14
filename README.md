@@ -1,9 +1,6 @@
 # RKM Net-Control
 
-![Release](https://shields.io)
-![Python](https://shields.io)
-![Extension](https://shields.io)
-![Platform](https://shields.io)
+![Release](https://img.shields.io/github/v/release/rkmconsultancey-ai/rkm-net-control?color=88c0d0&style=flat-square) ![Python](https://img.shields.io/badge/Python-3.11+-a3be8c?style=flat-square&logo=python&logoColor=white) ![Extension](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-ebcb8b?style=flat-square&logo=googlechrome&logoColor=2e3440) ![Platform](https://img.shields.io/badge/Platform-ChromeOS_%7C_Crostini-81a1c1?style=flat-square)
 
 Standalone network diagnostic, port visibility, and endpoint probe service decoupled from `~/fhs_master_root`, paired with a Manifest V3 ChromeOS companion extension.
 
