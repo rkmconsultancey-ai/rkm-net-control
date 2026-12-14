@@ -1,0 +1,12 @@
+{
+  "app_name": "RKM Net-Control",
+  "port": 8090,
+  "bind_host": "0.0.0.0",
+  "targets": [
+    {"name": "FHS Static Dashboard", "scope": "LOCAL_BRIDGE", "url": "http://localhost:8080/", "auth_env": null},
+    {"name": "RKMNotebook LLM API", "scope": "LOCAL_BRIDGE", "url": "http://localhost:8085/", "auth_env": null},
+    {"name": "FHS Control Server", "scope": "LOCAL_ONLY", "url": "http://localhost:8765/api/status", "auth_env": null},
+    {"name": "RKM Virtual Drive Agent", "scope": "LOCAL_ONLY", "url": "http://localhost:8766/health", "auth_env": "RKM_VD_TOKEN"},
+    {"name": "Public DNS Connectivity", "scope": "PUBLIC", "url": "https://cloudflare-dns.com", "auth_env": null}
+  ]
+}
