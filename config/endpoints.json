@@ -1,0 +1,9 @@
+{
+  "rkm_services": [
+    {"name": "RKM Master Control Server", "host": "127.0.0.1", "port": 8765},
+    {"name": "RKM Virtual Drive Agent", "host": "127.0.0.1", "port": 8766},
+    {"name": "RKM Live Projects JSON API", "host": "127.0.0.1", "port": 8095},
+    {"name": "RKM Net Control Target", "host": "127.0.0.1", "port": 8090},
+    {"name": "RKM Extension Control Target", "host": "127.0.0.1", "port": 8091}
+  ]
+}

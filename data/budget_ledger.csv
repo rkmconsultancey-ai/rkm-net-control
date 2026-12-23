@@ -1,0 +1,4 @@
+Project_ID,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
+RKM-PRJ-031,Phase 1: Scaffolding,FHS Directory & Git Setup,5000,0,5000,Completed
+RKM-PRJ-031,Phase 2: Core Engine,API & Control Server Wiring,15000,0,15000,In Progress
+RKM-PRJ-031,Phase 3: UI & Audit,Dashboard & ODP Audit Verification,10000,0,10000,Planned
