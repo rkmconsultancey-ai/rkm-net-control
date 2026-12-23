@@ -1,9 +1,94 @@
 {
   "rkm_services": [
-    {"name": "RKM Master Control Server", "host": "127.0.0.1", "port": 8765},
-    {"name": "RKM Virtual Drive Agent", "host": "127.0.0.1", "port": 8766},
-    {"name": "RKM Live Projects JSON API", "host": "127.0.0.1", "port": 8095},
-    {"name": "RKM Net Control Target", "host": "127.0.0.1", "port": 8090},
-    {"name": "RKM Extension Control Target", "host": "127.0.0.1", "port": 8091}
+    {
+      "name": "RKM Master Control Server",
+      "host": "127.0.0.1",
+      "port": 8765
+    },
+    {
+      "name": "RKM Virtual Drive Agent",
+      "host": "127.0.0.1",
+      "port": 8766
+    },
+    {
+      "name": "RKM Live Projects JSON API",
+      "host": "127.0.0.1",
+      "port": 8095
+    },
+    {
+      "name": "RKM Net Control Target",
+      "host": "127.0.0.1",
+      "port": 8090
+    },
+    {
+      "name": "RKM Extension Control Target",
+      "host": "127.0.0.1",
+      "port": 8091
+    },
+    {
+      "name": "RKM Client Portal & eTIMS Billing",
+      "host": "127.0.0.1",
+      "port": 8092
+    },
+    {
+      "name": "RKM CV Editor (JSON Resume)",
+      "host": "127.0.0.1",
+      "port": 8093
+    },
+    {
+      "name": "RKM Bookmark Manager",
+      "host": "127.0.0.1",
+      "port": 8094
+    },
+    {
+      "name": "RKM loren-ipsum Studio",
+      "host": "127.0.0.1",
+      "port": 8097
+    },
+    {
+      "name": "RKM Mount & Portfolio Scanner",
+      "host": "127.0.0.1",
+      "port": 8099
+    },
+    {
+      "name": "RKM IFRS Chart of Accounts",
+      "host": "127.0.0.1",
+      "port": 8100
+    },
+    {
+      "name": "RKM Book of Accounts (GL & P&L)",
+      "host": "127.0.0.1",
+      "port": 8101
+    },
+    {
+      "name": "RKM Universal Meter Management",
+      "host": "127.0.0.1",
+      "port": 8102
+    },
+    {
+      "name": "RKM Developer & ERP Dashboard",
+      "host": "127.0.0.1",
+      "port": 8103
+    },
+    {
+      "name": "LedgerVault SHA-256 Audit Engine",
+      "host": "127.0.0.1",
+      "port": 8104
+    },
+    {
+      "name": "RKM Virtual Drive (.odp Engine)",
+      "host": "127.0.0.1",
+      "port": 8105
+    },
+    {
+      "name": "RKM FHS Real-Time File Monitor",
+      "host": "127.0.0.1",
+      "port": 8106
+    },
+    {
+      "name": "RKM Executive Storefront Portal",
+      "host": "127.0.0.1",
+      "port": 8107
+    }
   ]
 }
